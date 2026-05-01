@@ -1,0 +1,33 @@
+/* stylling wrapper */
+.navbarwrapper{
+    width: 100%;
+    height: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 2px 2px #f1f1f1;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.navlinks {
+    text-decoration: none;
+    color:black;
+    font-size: large;
+}
+
+.navlinks:hover{
+    text-decoration: underline;
+}
+
+.navmenu{
+    display: flex;
+    gap:30px;
+}
+
+
+.active{
+    color: red;
+    /*.active is inbuilt classname of navlinks  */
+    /* above line highlights the active page */               
+}
+

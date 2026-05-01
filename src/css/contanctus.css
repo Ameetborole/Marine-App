@@ -1,0 +1,79 @@
+/* main wrapper for alignment */
+.mainWrapper{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+/* text aligning */
+.textcontainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.contanctus{
+    color:#094857;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.slogan{
+    color:#094857;
+    font-size: 30px;
+    margin-top: 20px;
+    font-weight: 700;
+
+}   
+
+.partner{
+    color:rgb(11, 155, 222);
+    font-weight: 700;
+}
+
+.text2 {
+    padding: 10px 20px;
+    color: #094857;
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;   /* don't use flex on blocks */
+}
+
+.description {
+    margin-top: 20px;
+    padding: 10px 20px;
+    text-align: center;   /* 👈 important */
+    max-width: 800px;     /* 👈 keeps text readable */
+}
+
+/* contanct card styling  */
+.contanctElements{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap:20px;
+    padding: 20px;
+}
+
+.contanctinfo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1 1 220px;
+    max-width: 250px; 
+    box-shadow: 0px 0px 2px 2px #f1f1f1;
+    border-radius: 10px;
+    padding: 20px;
+    align-items: center;
+    gap:5px;
+    cursor: pointer;
+}
+
+.contanctinfo {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.contanctinfo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}

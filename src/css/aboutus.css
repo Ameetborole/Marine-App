@@ -1,0 +1,93 @@
+/* main container */
+.aboutwrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:10px;
+    padding: 40px 20px;
+    flex-wrap: wrap;   /* 👈 important */
+}
+
+
+/* image styling */
+.imgcontainer{
+    display: flex;
+    flex: 1;
+    justify-content: space-around;
+}
+
+.imgcontainer img{
+    border-radius: 20px;
+    max-width: 450px;
+    height: auto;
+}
+
+.textcontainer {
+    flex: 1;
+    min-width: 280px;   /* 👈 prevents shrinking too much */
+    text-align: justify;
+}
+
+.textcontainer h3{
+    color:rgb(11, 155, 222);
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* feature styling */
+
+.featureTitle{
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+    font-size: 30px;
+    font-weight: bold;
+    color:rgb(11, 155, 222);
+}
+
+.featureBoxes {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    padding: 10px;
+    flex-wrap: wrap;   /* 👈 must add */
+}
+.card{
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    transition: transform 0.2s,box-shadow 0.2s;
+    cursor: pointer;
+    width:250px;
+}
+
+.card p{
+    margin: 4px;
+}
+.card p:first-of-type {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* mobile responsiveness */
+
+@media (max-width: 768px) {
+    .aboutwrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .textcontainer {
+        width: 100%;
+    }
+
+    .imgcontainer {
+        width: 100%;
+    }
+}

@@ -1,0 +1,116 @@
+/* Button's -->> buy and sell */
+.toggle{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.toggle button{
+    padding:8px 25px;
+    border-radius: 10px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.50s;
+
+}
+
+.activeToggle{
+    background-color: rgb(11, 106, 231);
+    color:white;
+}
+
+/* All text in form---> p tags,Main heading  */
+.formcontainer {
+    padding-top: 30px;
+}
+
+.formcontainer .heading{
+    font-size: 34px;
+    font-weight: 600;
+    color: white;
+}
+
+.formcontainer p{
+    color:white;
+}
+
+.formcontainer .fileLabel{
+    color: white;
+}
+
+
+/* Fill Up form  */
+
+.wrapper {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+.FormSection {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.FormSection input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.FormSection input:focus {
+    outline: none;
+    border: 1px solid rgb(11, 155, 222);
+    box-shadow: 0 0 5px rgba(11, 155, 222, 0.3);
+}
+
+.FormSection input:hover {
+    transform: scale(1.02);
+}
+
+.FormSection textarea{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid rgb(11, 155, 222);
+    box-shadow: 0 0 5px rgba(11, 155, 222, 0.3);
+    transition: all 0.3s ease;
+}
+
+.FormSection textarea:focus{
+    outline: none;
+}
+
+.FormSection textarea:hover {
+    transform: scale(1.02);
+}
+
+.FormSection .file{
+    background-color: aliceblue;
+    cursor: pointer;
+    color:grey;
+}
+
+.FormSection .sendbtn{
+    padding:8px;
+    width:150px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.50s ease;
+}
+
+
+.FormSection .sendbtn:hover{
+    background-color: rgb(11, 106, 231);
+    transform:translatey(-2px);
+    color:white;
+}
